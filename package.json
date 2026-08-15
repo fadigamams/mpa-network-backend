@@ -1,0 +1,22 @@
+{
+  "name": "medipassafrica-network-backend",
+  "version": "1.0.0",
+  "description": "Backend Réseau médical MediPassAfrica — auth, annuaire, messagerie temps réel, communauté, cas cliniques, sang/transplantation",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "migrate": "node migrate.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "pg": "^8.12.0",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "socket.io": "^4.7.5",
+    "dotenv": "^16.4.5"
+  }
+}
